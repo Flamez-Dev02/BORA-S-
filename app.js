@@ -1,6 +1,6 @@
 "use strict";
 const content = window.BoraContent || {
-    secretCode: "BORA",
+    secretCode: "DAN",
     letterTitle: "",
     letter: [
         "Bora,\n\nHappy Birthday once again! 💗💗",
@@ -44,27 +44,6 @@ const content = window.BoraContent || {
         { src: "assets/bora-pink-gate.jpeg", alt: "Bora by a gate", caption: "Still the main character.", date: "Favourite moment", category: "beautiful" }
     ]
 };
-const roach = document.querySelector(".cute-roach");
-const cockroachCard = document.querySelector(".cockroach-card");
-if (cockroachCard) {
-    cockroachCard.addEventListener("pointermove", (event) => {
-        if (!roach || window.matchMedia("(prefers-reduced-motion: reduce)").matches)
-            return;
-        const pointer = event;
-        const card = pointer.currentTarget;
-        const rect = card.getBoundingClientRect();
-        const x = (pointer.clientX - rect.left) / rect.width - 0.5;
-        const y = (pointer.clientY - rect.top) / rect.height - 0.5;
-        roach.style.animation = "none";
-        roach.style.translate = `${x * 10}px ${y * 8}px`;
-    });
-    cockroachCard.addEventListener("pointerleave", () => {
-        if (!roach)
-            return;
-        roach.style.translate = "";
-        roach.style.animation = "";
-    });
-}
 function renderMemoryContainers() {
     const holder = document.getElementById("memory-containers");
     if (!holder)

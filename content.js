@@ -1,5 +1,5 @@
 window.BoraContent = {
-    secretCode: "BORA",
+    secretCode: "DAN",
     letterTitle: "",
     letter: [
         "Bora,\n\nHappy Birthday once again! 💗💗",
