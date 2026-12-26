@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Bora ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <main>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <img class="brand-logo" src="assets/bora-logo.jpeg" alt="Bora Scents">
+      </a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#memories">Memories</a>
+        <a href="#secret">Secret</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">A little celebration</p>
+        <h1>The kind of person<br><em>you just keep cheering for.</em></h1>
+        <p class="hero-note">This corner of the internet is for every laugh, every brave moment, and every version of you we love. 🥰</p>
+      </div>
+      <div class="hero-portrait">
+        <div class="photo-frame">
+          <img src="assets/bora-flowers.jpeg" alt="Bora smiling outdoors">
+        </div>
+        <span class="doodle doodle-heart">♡</span>
+        <span class="doodle doodle-spark">✦</span>
+      </div>
+    </section>
+
+    <section class="cockroach-card" id="about" aria-labelledby="cockroach-title">
+      <div class="cockroach-art" aria-hidden="true">
+        <div class="speed-line speed-one"></div>
+        <div class="speed-line speed-two"></div>
+        <div class="cute-roach">
+          <div class="roach-antenna left"></div>
+          <div class="roach-antenna right"></div>
+          <div class="roach-head">
+            <span class="roach-eye left-eye"></span>
+            <span class="roach-eye right-eye"></span>
+            <span class="roach-smile"></span>
+          </div>
+          <div class="roach-body"></div>
+          <span class="roach-leg leg-a"></span>
+          <span class="roach-leg leg-b"></span>
+          <span class="roach-leg leg-c"></span>
+          <span class="roach-leg leg-d"></span>
+        </div>
+        <div class="tiny-badge">tiny hero</div>
+      </div>
+
+      <div class="cockroach-copy">
+        <p class="card-kicker">........</p>
+        <h2 id="cockroach-title">Scared of Cockroaches,<br><em>But Still the Hero</em> 😂</h2>
+        <div class="message">
+          <p>One thing about Bora? Cockroaches can make her afraid, but that doesn’t mean she’s letting them win. 😭😂</p>
+          <p>She might scream, panic or act like the world is coming to an end, but somehow, she can still gather the courage to kill one.</p>
+          <p>Honestly, the combination of fear and bravery is hilarious. 😂</p>
+          <p>Bora, you’re proof that being scared doesn’t mean you aren’t brave. Sometimes, courage is simply facing what scares you… even if it’s a cockroach. 😭❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">Memory archive</p>
+        <h2>Little moments, big <em>Bora energy.</em> </h2>
+      </div>
+
+      <div class="memory-grid">
+        <figure class="memory-card tall">
+          <img src="assets/bora-cinema.jpeg" alt="Bora at a cinema">
+             <p>My Fav </p>
+          <figcaption>
+            <span>01</span>
+
+          </figcaption>
+        </figure>
+        <figure class="memory-card">
+          <img src="assets/bora-campus.jpeg" alt="Bora outside campus">
+          <figcaption>
+            <span>02</span>
+            <p>Siwes Defense</p>
+          </figcaption>
+        </figure>
+        <figure class="memory-card">
+          <img src="assets/bora-girls.jpeg" alt="Bora and friends outside">
+          <figcaption>
+            <span>03</span>
+            <p>The gang</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="video-memory">
+        <video controls playsinline preload="metadata" poster="assets/bora-girls.jpeg">
+          <source src="assets/bora-memory.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <div class="video-caption">
+          <span class="tape">PLAY THIS</span>
+          <p>One more moment worth keeping. ❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secret-section" id="secret" aria-labelledby="secret-title">
+      <div class="secret-intro" id="secret-intro">
+        <h2 id="secret-title">Happy Birthday Deborah</h2>
+        <div class="envelope envelope-locked" aria-hidden="true">
+          <span class="envelope-flap"></span>
+          <span class="seal"><span class="seal-lock">▣</span></span>
+          <span class="letter-peek">Bora</span>
+        </div>
+        <button class="open-secret" type="button" id="open-secret">Open Your Message</button>
+      </div>
+
+      <div class="passcode-panel" id="passcode-panel" hidden>
+        <button class="back-secret" type="button" id="back-secret">← Back</button>
+        <p class="eyebrow">A tiny password check</p>
+        <h2>Only Bora Knows This…</h2>
+        <p>Enter the secret code to unlock your handwritten letter.</p>
+        <form id="passcode-form" autocomplete="off">
+          <label for="passcode">Secret code</label>
+          <div class="passcode-row">
+            <input id="passcode" name="passcode" type="text" maxlength="12" placeholder="Type here..." aria-describedby="attempts">
+            <button type="submit">Unlock</button>
+          </div>
+          <p class="attempts" id="attempts">10 attempts remaining</p>
+          <p class="passcode-error" id="passcode-error" role="alert"></p>
+        </form>
+      </div>
+
+      <article class="handwritten-letter" id="handwritten-letter" hidden aria-label="Handwritten letter">
+        <div class="letter-date">For my favourite twin</div>
+        <div id="letter-content"></div>
+        <p class="letter-signature" id="letter-signature"></p>
+      </article>
+
+      <div class="locked-out" id="locked-out" hidden>
+        <h2>That was a good try, Bora. 💗</h2>
+        <p>The letter is staying tucked away for now. Explore the other memory containers and come back later.</p>
+        <button type="button" id="try-later">Try again later</button>
+      </div>
+    </section>
+
+    <section class="photo-surprise" id="photo-surprise" hidden aria-labelledby="surprise-title">
+      <div class="surprise-gallery" id="surprise-gallery">
+        <h3>Because One Picture Could Never Tell The Whole Story.</h3>
+        <div class="surprise-carousel" id="surprise-carousel"></div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading gallery-heading">
+        <div>
+          <p class="eyebrow">The photograph collection</p>
+          <h2 id="gallery-title">The Bora <em>Gallery</em> 💗</h2>
+        </div>
+        <p>Birthday smiles, funny moments and everything worth remembering.</p>
+      </div>
+      <div class="birthday-gallery" id="birthday-gallery"></div>
+
+      <div class="polaroid-wall" id="polaroid-wall">
+        <h3>Polaroid moments</h3>
+        <div class="polaroids" id="polaroids"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with a lot of admiration <span>💗</span></p>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">×</button>
+    <button type="button" class="lightbox-prev" id="lightbox-prev" aria-label="Previous photograph">‹</button>
+    <img id="lightbox-image" src="" alt="">
+    <div class="lightbox-caption">
+      <p id="lightbox-title"></p>
+      <span id="lightbox-date"></span>
+    </div>
+    <button type="button" class="lightbox-next" id="lightbox-next" aria-label="Next photograph">›</button>
+  </dialog>
+  <script src="content.js?v=4"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>
