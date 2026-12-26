@@ -71,4 +71,3 @@ window.BoraContent = {
         { src: "assets/bora-pink-gate.jpeg", alt: "Bora by a gate", caption: "Still the main character.", date: "Favourite moment", category: "beautiful" }
     ]
 };
-export {};
