@@ -15,3 +15,27 @@ document.querySelector(".cockroach-card").addEventListener("pointerleave", () =>
   roach.style.translate = "";
   roach.style.animation = "";
 });
+
+const birthdayIntro = document.getElementById("birthday-intro");
+const introSkip = document.getElementById("intro-skip");
+
+if (birthdayIntro) {
+  if (sessionStorage.getItem("birthdayIntroSeen") === "true") {
+    birthdayIntro.classList.add("is-hidden");
+  } else {
+    document.body.style.overflow = "hidden";
+
+    const closeIntro = () => {
+      if (birthdayIntro.classList.contains("is-opening")) return;
+      birthdayIntro.classList.add("is-opening");
+      sessionStorage.setItem("birthdayIntroSeen", "true");
+      window.setTimeout(() => {
+        birthdayIntro.classList.add("is-hidden");
+        document.body.style.overflow = "";
+      }, 1200);
+    };
+
+    introSkip?.addEventListener("click", closeIntro);
+    window.setTimeout(closeIntro, 3200);
+  }
+}
